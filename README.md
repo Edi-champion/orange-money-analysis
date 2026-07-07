@@ -120,6 +120,30 @@ products around.
 
 &#x20; real Orange Money data)
 
+
+
+## Why this matters (the business case)
+
+Orange Money's revenue and growth depend on two things: how much
+money moves through the platform, and whether customers can reliably
+access it when they need to. Both are shaped by decisions leadership
+has to make with limited budget — where to put more agents, and
+which products to push in marketing and partnerships.
+
+Right now, those decisions risk being made on intuition or anecdote
+("Senegal feels like our biggest market") rather than evidence. This
+analysis exists to replace that guesswork with numbers: which
+countries and transaction types are actually carrying the volume,
+where the platform is failing customers most often (a direct driver
+of churn and trust), and which customer segments are worth building
+dedicated products around.
+
+The stakes of getting this wrong: investing in agent expansion in a
+market that isn't actually driving volume wastes budget that could
+have grown a bigger market further. Ignoring a high-failure channel
+means customers keep hitting friction and may switch to a competitor
+like MTN Mobile Money or Wave.
+
 \- 500 rows — some subgroups (e.g. specific country + channel
 
 &#x20; combinations) are small enough that averages should be read
