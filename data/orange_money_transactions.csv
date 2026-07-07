@@ -1,0 +1,501 @@
+transaction_id,customer_id,country,transaction_type,channel,customer_segment,amount_xof,status,transaction_date,customer_age,is_new_customer
+1,CUST00328,Senegal,Bill Payment,Agent,Individual,6700,Success,2025-04-30,19,No
+2,CUST00333,Mali,Withdrawal,Agent,Individual,5900,Success,2025-04-21,39,Yes
+3,CUST00195,Senegal,Airtime Topup,USSD,Merchant,4900,Success,2025-10-10,58,No
+4,CUST00186,Cote d'Ivoire,Bill Payment,Agent,Individual,17800,Success,2025-05-23,41,No
+5,CUST00182,Senegal,Withdrawal,Mobile App,Individual,16000,Success,2025-03-25,35,No
+6,CUST00328,Mali,Withdrawal,Agent,Merchant,90400,Success,2025-10-18,38,No
+7,CUST00256,Cote d'Ivoire,Merchant Payment,Agent,Individual,6000,Success,2025-10-27,55,No
+8,CUST00113,Burkina Faso,Deposit,Agent,Merchant,81800,Success,2025-12-15,22,No
+9,CUST00306,Burkina Faso,Transfer,Mobile App,Merchant,78500,Success,2025-11-25,36,No
+10,CUST00233,Senegal,Bill Payment,USSD,SME,10900,Success,2025-11-24,30,No
+11,CUST00083,Cote d'Ivoire,Airtime Topup,Agent,Individual,800,Success,2025-02-10,49,No
+12,CUST00273,Guinea,Deposit,Agent,Individual,11700,Success,2025-12-20,37,No
+13,CUST00333,Cote d'Ivoire,Airtime Topup,Agent,Individual,500,Success,2025-01-31,20,No
+14,CUST00037,Cote d'Ivoire,Withdrawal,Agent,Individual,15300,Success,2025-07-28,24,No
+15,CUST00182,Cote d'Ivoire,Transfer,USSD,Individual,10900,Failed,2025-05-08,52,No
+16,CUST00217,Senegal,Transfer,Mobile App,Individual,2700,Success,2025-01-08,33,No
+17,CUST00249,Cote d'Ivoire,Airtime Topup,Mobile App,Individual,4700,Success,2025-05-27,64,No
+18,CUST00285,Mali,Transfer,Agent,Individual,5600,Success,2025-09-02,51,No
+19,CUST00261,Senegal,Deposit,USSD,Individual,8800,Failed,2025-05-07,20,No
+20,CUST00215,Mali,Transfer,Agent,Individual,18800,Success,2025-03-09,37,No
+21,CUST00038,Senegal,Transfer,USSD,Individual,14800,Success,2025-06-28,33,No
+22,CUST00081,Cote d'Ivoire,Transfer,Agent,SME,193100,Success,2025-10-11,60,Yes
+23,CUST00069,Senegal,Airtime Topup,USSD,Individual,2000,Success,2025-05-16,34,No
+24,CUST00027,Senegal,Transfer,Agent,Individual,37200,Success,2025-08-15,45,No
+25,CUST00058,Senegal,Airtime Topup,Mobile App,Individual,1200,Success,2025-06-07,20,No
+26,CUST00108,Mali,Transfer,Agent,Individual,8700,Success,2025-04-01,19,No
+27,CUST00171,Guinea,Withdrawal,USSD,Individual,8900,Success,2025-07-15,48,No
+28,CUST00236,Cote d'Ivoire,Airtime Topup,Mobile App,Individual,1800,Success,2025-05-23,50,No
+29,CUST00275,Cote d'Ivoire,Deposit,Mobile App,Individual,5000,Success,2025-09-19,54,No
+30,CUST00023,Mali,Deposit,Mobile App,Individual,42900,Success,2025-07-06,60,No
+31,CUST00320,Cote d'Ivoire,Airtime Topup,USSD,Individual,2300,Success,2025-03-07,60,No
+32,CUST00090,Mali,Withdrawal,Agent,Individual,8000,Success,2025-12-02,46,No
+33,CUST00110,Cote d'Ivoire,Airtime Topup,Mobile App,Individual,3500,Success,2025-02-17,33,No
+34,CUST00116,Guinea,Deposit,Agent,SME,161900,Success,2025-11-19,63,No
+35,CUST00254,Cote d'Ivoire,Deposit,USSD,Merchant,75200,Success,2025-12-23,21,No
+36,CUST00063,Cote d'Ivoire,Airtime Topup,USSD,SME,4500,Success,2025-09-16,53,No
+37,CUST00082,Mali,Transfer,Agent,Individual,29900,Success,2025-11-17,46,Yes
+38,CUST00147,Senegal,Withdrawal,Mobile App,Individual,6100,Success,2025-04-20,44,No
+39,CUST00239,Cote d'Ivoire,Withdrawal,Agent,Merchant,68300,Success,2025-10-22,18,No
+40,CUST00153,Mali,Airtime Topup,Mobile App,Individual,3200,Success,2025-04-23,49,Yes
+41,CUST00173,Mali,Airtime Topup,USSD,Merchant,3200,Success,2025-02-12,26,No
+42,CUST00094,Senegal,Withdrawal,Agent,Individual,23800,Success,2025-08-04,23,No
+43,CUST00277,Senegal,Merchant Payment,Agent,Individual,45700,Success,2025-08-31,54,No
+44,CUST00239,Mali,Bill Payment,Agent,Individual,50100,Failed,2025-02-25,37,No
+45,CUST00193,Cote d'Ivoire,Bill Payment,Agent,Individual,47500,Success,2025-11-04,54,No
+46,CUST00178,Cote d'Ivoire,Transfer,Agent,Individual,4200,Success,2025-08-10,58,No
+47,CUST00236,Mali,Transfer,USSD,SME,28700,Success,2025-09-05,64,No
+48,CUST00166,Guinea,Airtime Topup,Agent,Merchant,3200,Success,2025-01-15,38,No
+49,CUST00109,Cote d'Ivoire,Withdrawal,Agent,Individual,43200,Success,2025-04-08,64,No
+50,CUST00285,Mali,Bill Payment,USSD,Individual,17200,Success,2025-06-06,41,No
+51,CUST00272,Cote d'Ivoire,Merchant Payment,USSD,Individual,12200,Success,2025-04-09,65,No
+52,CUST00095,Senegal,Bill Payment,Agent,Individual,58900,Success,2025-06-01,29,No
+53,CUST00274,Senegal,Deposit,Agent,Individual,19700,Success,2025-05-26,46,No
+54,CUST00027,Senegal,Airtime Topup,Agent,Individual,3600,Success,2025-10-16,23,No
+55,CUST00061,Cote d'Ivoire,Withdrawal,USSD,Individual,24600,Failed,2025-06-02,45,No
+56,CUST00318,Senegal,Merchant Payment,Agent,Merchant,60200,Success,2025-05-03,22,No
+57,CUST00210,Cote d'Ivoire,Transfer,Agent,Individual,34800,Success,2025-12-18,34,No
+58,CUST00321,Mali,Airtime Topup,Agent,Individual,1700,Success,2025-01-31,37,No
+59,CUST00292,Burkina Faso,Transfer,Agent,Individual,11100,Success,2025-08-13,20,No
+60,CUST00166,Mali,Deposit,Agent,Individual,44300,Success,2025-12-11,54,Yes
+61,CUST00090,Cote d'Ivoire,Transfer,Mobile App,Individual,18400,Success,2025-02-16,44,No
+62,CUST00054,Guinea,Withdrawal,USSD,Individual,15200,Success,2025-06-15,43,No
+63,CUST00001,Mali,Transfer,Agent,Individual,6100,Success,2025-01-27,53,Yes
+64,CUST00148,Cote d'Ivoire,Bill Payment,Agent,SME,13700,Success,2025-10-10,32,No
+65,CUST00059,Cote d'Ivoire,Deposit,USSD,Individual,24500,Success,2025-09-05,33,No
+66,CUST00075,Cote d'Ivoire,Merchant Payment,Agent,Merchant,89700,Success,2025-08-01,50,No
+67,CUST00002,Senegal,Withdrawal,USSD,SME,97500,Success,2025-06-26,52,No
+68,CUST00165,Guinea,Merchant Payment,Agent,Individual,30600,Success,2025-08-31,42,No
+69,CUST00340,Guinea,Transfer,Agent,SME,81500,Success,2025-02-21,47,Yes
+70,CUST00074,Cote d'Ivoire,Transfer,Agent,Individual,35400,Success,2025-11-29,39,No
+71,CUST00274,Cote d'Ivoire,Withdrawal,USSD,Merchant,82700,Success,2025-11-21,24,No
+72,CUST00154,Burkina Faso,Deposit,USSD,Individual,10900,Success,2025-10-17,29,No
+73,CUST00041,Mali,Withdrawal,USSD,Individual,15500,Success,2025-08-24,18,No
+74,CUST00239,Burkina Faso,Bill Payment,Agent,Individual,40100,Success,2025-05-09,37,No
+75,CUST00197,Guinea,Deposit,Agent,Individual,5300,Success,2025-12-04,18,No
+76,CUST00026,Burkina Faso,Bill Payment,USSD,Merchant,49100,Success,2025-04-08,61,No
+77,CUST00338,Mali,Deposit,Agent,Individual,4900,Success,2025-06-01,44,No
+78,CUST00068,Guinea,Airtime Topup,Agent,Individual,4600,Failed,2025-06-01,39,No
+79,CUST00240,Burkina Faso,Deposit,Mobile App,Merchant,22700,Success,2025-10-02,41,No
+80,CUST00135,Mali,Airtime Topup,Mobile App,Individual,4600,Success,2025-02-02,47,No
+81,CUST00155,Mali,Deposit,Agent,Individual,6100,Success,2025-07-09,65,No
+82,CUST00277,Cote d'Ivoire,Bill Payment,Agent,Individual,27400,Failed,2025-01-17,31,No
+83,CUST00121,Guinea,Deposit,USSD,Individual,37100,Success,2025-04-08,47,Yes
+84,CUST00109,Mali,Transfer,Agent,Merchant,34500,Success,2025-02-05,53,No
+85,CUST00111,Guinea,Withdrawal,USSD,Merchant,57500,Pending,2025-03-08,29,Yes
+86,CUST00014,Senegal,Withdrawal,USSD,Individual,5500,Success,2025-02-02,41,No
+87,CUST00056,Cote d'Ivoire,Withdrawal,USSD,Individual,69200,Success,2025-11-26,21,No
+88,CUST00206,Cote d'Ivoire,Deposit,USSD,Individual,30000,Success,2025-03-06,58,No
+89,CUST00167,Cote d'Ivoire,Transfer,Agent,Individual,8400,Success,2025-12-02,53,No
+90,CUST00111,Cote d'Ivoire,Airtime Topup,Agent,Merchant,1900,Success,2025-05-11,27,No
+91,CUST00243,Senegal,Airtime Topup,Agent,Individual,3000,Success,2025-10-15,60,Yes
+92,CUST00182,Guinea,Merchant Payment,Agent,Merchant,23000,Success,2025-02-23,31,No
+93,CUST00247,Senegal,Deposit,USSD,Individual,31100,Success,2025-10-15,57,No
+94,CUST00330,Cote d'Ivoire,Transfer,USSD,Individual,5500,Success,2025-06-23,29,No
+95,CUST00290,Mali,Deposit,USSD,SME,40300,Success,2025-08-21,41,No
+96,CUST00167,Guinea,Transfer,Agent,Individual,3900,Success,2025-05-20,45,No
+97,CUST00227,Cote d'Ivoire,Withdrawal,Agent,Individual,2500,Success,2025-09-27,20,No
+98,CUST00307,Senegal,Withdrawal,Mobile App,Merchant,76600,Success,2025-09-12,29,Yes
+99,CUST00273,Mali,Transfer,USSD,Merchant,60700,Success,2025-08-02,43,Yes
+100,CUST00167,Senegal,Merchant Payment,Agent,Individual,9500,Success,2025-08-12,51,Yes
+101,CUST00159,Mali,Withdrawal,USSD,Individual,19700,Success,2025-06-28,59,No
+102,CUST00121,Senegal,Withdrawal,Agent,Individual,19600,Failed,2025-11-18,54,No
+103,CUST00230,Mali,Airtime Topup,USSD,SME,2600,Success,2025-05-21,40,No
+104,CUST00159,Cote d'Ivoire,Deposit,Agent,Individual,3300,Success,2025-10-25,65,No
+105,CUST00231,Burkina Faso,Transfer,Agent,Individual,14000,Success,2025-06-25,23,No
+106,CUST00089,Senegal,Bill Payment,Mobile App,Individual,55500,Success,2025-06-23,21,No
+107,CUST00332,Cote d'Ivoire,Withdrawal,USSD,Individual,6300,Success,2025-03-08,23,No
+108,CUST00193,Mali,Withdrawal,Agent,Individual,21500,Success,2025-06-08,31,No
+109,CUST00249,Senegal,Merchant Payment,Agent,Individual,29800,Success,2025-09-27,,No
+110,CUST00317,Senegal,Withdrawal,Agent,Merchant,269600,Success,2025-08-13,,No
+111,CUST00122,Burkina Faso,Transfer,USSD,Merchant,32200,Pending,2025-08-29,30,No
+112,CUST00293,Burkina Faso,Transfer,Agent,Individual,40800,Success,2025-11-06,34,Yes
+113,CUST00247,Guinea,Transfer,Agent,Merchant,88400,Success,2025-05-20,50,Yes
+114,CUST00224,Senegal,Merchant Payment,USSD,Merchant,118600,Success,2025-07-11,23,No
+115,CUST00015,Cote d'Ivoire,Deposit,USSD,Individual,39600,Failed,2025-12-28,57,Yes
+116,CUST00041,Senegal,Withdrawal,Agent,SME,119900,Success,2025-05-02,21,No
+117,CUST00328,Guinea,Transfer,Agent,Merchant,55200,Success,2025-05-04,36,No
+118,CUST00315,Cote d'Ivoire,Transfer,Agent,Individual,14100,Failed,2025-10-06,50,No
+119,CUST00200,Guinea,Deposit,Agent,Individual,22700,Success,2025-05-04,58,Yes
+120,CUST00298,Mali,Withdrawal,Agent,Individual,22500,Success,2025-08-26,48,No
+121,CUST00070,Senegal,Airtime Topup,Agent,Individual,2900,Success,2025-11-28,40,No
+122,CUST00025,Guinea,Withdrawal,Agent,Individual,32300,Pending,2025-09-12,41,No
+123,CUST00266,Senegal,Deposit,Agent,Individual,9700,Success,2025-06-01,56,No
+124,CUST00086,Mali,Withdrawal,Agent,Merchant,63500,Success,2025-12-14,19,Yes
+125,CUST00312,Mali,Transfer,Agent,Individual,18300,Failed,2025-01-17,61,No
+126,CUST00190,Cote d'Ivoire,Bill Payment,USSD,Individual,18700,Success,2025-04-06,42,No
+127,CUST00061,Senegal,Withdrawal,Agent,SME,97700,Success,2025-08-20,63,No
+128,CUST00045,Guinea,Merchant Payment,Mobile App,Individual,25300,Success,2025-06-03,63,No
+129,CUST00327,Senegal,Withdrawal,Agent,SME,146400,Success,2025-07-04,41,No
+130,CUST00283,Senegal,Airtime Topup,Agent,Individual,2300,Success,2025-10-22,38,No
+131,CUST00231,Cote d'Ivoire,Transfer,Agent,Merchant,56900,Success,2025-03-08,21,No
+132,CUST00266,Senegal,Deposit,Agent,Individual,5200,Success,2025-03-06,57,No
+133,CUST00258,Mali,Transfer,USSD,Individual,76400,Success,2025-10-16,,No
+134,CUST00042,Senegal,Transfer,USSD,Individual,25000,Success,2025-09-12,52,No
+135,CUST00155,Cote d'Ivoire,Airtime Topup,USSD,Individual,1400,Success,2025-06-10,38,No
+136,CUST00177,Burkina Faso,Deposit,Agent,Individual,8400,Success,2025-05-07,21,No
+137,CUST00197,Guinea,Withdrawal,Mobile App,Merchant,68000,Success,2025-09-21,37,No
+138,CUST00047,Burkina Faso,Transfer,Mobile App,Individual,10800,Success,2025-12-01,36,No
+139,CUST00056,Cote d'Ivoire,Airtime Topup,USSD,Merchant,3100,Success,2025-10-11,42,No
+140,CUST00282,Senegal,Merchant Payment,USSD,Individual,39200,Success,2025-06-23,41,No
+141,CUST00102,Mali,Withdrawal,Agent,Individual,59600,Success,2025-03-18,50,Yes
+142,CUST00314,Cote d'Ivoire,Withdrawal,USSD,Merchant,61600,Success,2025-09-08,37,No
+143,CUST00009,Cote d'Ivoire,Bill Payment,Mobile App,Individual,42800,Success,2025-08-31,59,No
+144,CUST00297,Cote d'Ivoire,Bill Payment,USSD,Individual,51300,Success,2025-12-15,54,No
+145,CUST00057,Senegal,Transfer,Agent,Individual,5900,Success,2025-08-30,65,No
+146,CUST00071,Cote d'Ivoire,Transfer,Mobile App,Individual,11900,Success,2025-12-13,64,No
+147,CUST00136,Mali,Deposit,Agent,Individual,9000,Success,2025-12-27,48,No
+148,CUST00141,Senegal,Transfer,Agent,Merchant,40400,Success,2025-03-16,36,No
+149,CUST00041,Cote d'Ivoire,Transfer,Agent,Individual,5500,Failed,2025-12-23,24,No
+150,CUST00301,Senegal,Deposit,Mobile App,Individual,8900,Success,2025-08-30,26,Yes
+151,CUST00282,Burkina Faso,Deposit,USSD,Merchant,45100,Success,2025-05-28,59,Yes
+152,CUST00046,Mali,Withdrawal,USSD,Merchant,26700,Failed,2025-01-19,43,No
+153,CUST00096,Burkina Faso,Merchant Payment,Mobile App,Merchant,54300,Failed,2025-09-16,30,No
+154,CUST00170,Senegal,Transfer,Agent,Individual,63100,Success,2025-04-09,58,No
+155,CUST00219,Cote d'Ivoire,Deposit,USSD,Individual,6400,Success,2025-05-14,46,No
+156,CUST00169,Cote d'Ivoire,Bill Payment,Agent,Individual,11500,Success,2025-07-27,63,No
+157,CUST00061,Mali,Merchant Payment,Agent,Individual,44500,Success,2025-11-07,62,No
+158,CUST00242,Mali,Airtime Topup,USSD,Merchant,4000,Success,2025-09-28,22,No
+159,CUST00058,Senegal,Transfer,Agent,Individual,6500,Success,2025-03-01,63,No
+160,CUST00047,Guinea,Transfer,Agent,Individual,10200,Success,2025-12-11,64,Yes
+161,CUST00131,Guinea,Bill Payment,USSD,Individual,59700,Failed,2025-02-05,48,Yes
+162,CUST00210,Senegal,Deposit,USSD,Individual,37000,Failed,2025-08-18,42,No
+163,CUST00339,Guinea,Deposit,Mobile App,Individual,40700,Success,2025-04-25,19,No
+164,CUST00238,Mali,Transfer,Agent,Merchant,30800,Success,2025-02-27,,No
+165,CUST00315,Guinea,Airtime Topup,Agent,Individual,700,Success,2025-07-25,52,No
+166,CUST00029,Senegal,Merchant Payment,Agent,Merchant,60900,Success,2025-06-14,27,No
+167,CUST00267,Senegal,Withdrawal,Agent,SME,123800,Success,2025-06-26,60,No
+168,CUST00269,Cote d'Ivoire,Withdrawal,Agent,Individual,25900,Success,2025-06-03,27,No
+169,CUST00030,Cote d'Ivoire,Merchant Payment,USSD,Individual,8600,Success,2025-08-19,23,No
+170,CUST00098,Senegal,Withdrawal,USSD,Individual,19300,Success,2025-04-17,39,No
+171,CUST00008,Senegal,Deposit,USSD,Individual,33100,Success,2025-05-03,36,No
+172,CUST00274,Mali,Withdrawal,Agent,Merchant,39900,Success,2025-06-13,41,No
+173,CUST00024,Cote d'Ivoire,Withdrawal,Agent,Individual,55100,Success,2025-03-20,32,No
+174,CUST00126,Cote d'Ivoire,Transfer,USSD,Individual,19600,Success,2025-06-30,64,No
+175,CUST00095,Burkina Faso,Transfer,USSD,Individual,24800,Failed,2025-04-29,27,Yes
+176,CUST00259,Cote d'Ivoire,Deposit,USSD,SME,90000,Success,2025-10-02,19,No
+177,CUST00221,Guinea,Merchant Payment,Agent,Individual,7400,Success,2025-07-01,43,Yes
+178,CUST00208,Cote d'Ivoire,Withdrawal,USSD,Individual,4500,Success,2025-09-01,,Yes
+179,CUST00088,Senegal,Airtime Topup,USSD,Individual,1700,Failed,2025-12-17,52,No
+180,CUST00017,Senegal,Airtime Topup,Agent,Individual,3100,Success,2025-12-13,39,No
+181,CUST00072,Guinea,Bill Payment,Agent,Individual,17800,Success,2025-11-06,56,No
+182,CUST00168,Senegal,Withdrawal,Mobile App,Individual,10000,Success,2025-02-13,36,No
+183,CUST00038,Senegal,Deposit,USSD,Individual,21600,Success,2025-01-03,46,No
+184,CUST00139,Senegal,Deposit,Agent,Individual,13600,Success,2025-10-11,56,No
+185,CUST00198,Senegal,Withdrawal,USSD,Individual,6400,Success,2025-03-28,37,No
+186,CUST00075,Senegal,Transfer,Agent,Individual,6100,Success,2025-11-17,57,No
+187,CUST00055,Senegal,Deposit,Agent,Merchant,17200,Success,2025-08-09,59,No
+188,CUST00070,Cote d'Ivoire,Transfer,USSD,Individual,6400,Success,2025-12-22,54,No
+189,CUST00167,Cote d'Ivoire,Airtime Topup,Agent,Individual,3000,Success,2025-10-09,,No
+190,CUST00108,Cote d'Ivoire,Withdrawal,USSD,Merchant,89400,Success,2025-11-21,34,No
+191,CUST00217,Guinea,Deposit,Mobile App,Individual,10100,Failed,2025-12-21,20,No
+192,CUST00185,Mali,Airtime Topup,USSD,Merchant,3500,Success,2025-11-10,,No
+193,CUST00332,Cote d'Ivoire,Bill Payment,Mobile App,Individual,36900,Success,2025-08-17,47,No
+194,CUST00302,Mali,Deposit,Mobile App,Individual,21700,Success,2025-04-16,40,No
+195,CUST00225,Mali,Transfer,Agent,Individual,10500,Success,2025-05-05,53,No
+196,CUST00287,Cote d'Ivoire,Transfer,USSD,Individual,3800,Success,2025-11-11,46,No
+197,CUST00200,Senegal,Withdrawal,Agent,Individual,34900,Success,2025-10-02,38,No
+198,CUST00059,Senegal,Airtime Topup,Agent,Individual,3100,Success,2025-08-23,61,No
+199,CUST00153,Burkina Faso,Transfer,USSD,Individual,8900,Success,2025-03-14,44,No
+200,CUST00295,Cote d'Ivoire,Deposit,USSD,Individual,15500,Success,2025-06-11,57,Yes
+201,CUST00184,Burkina Faso,Transfer,Agent,Individual,17000,Success,2025-09-09,46,No
+202,CUST00043,Cote d'Ivoire,Airtime Topup,Agent,Individual,4000,Success,2025-09-11,25,No
+203,CUST00138,Guinea,Airtime Topup,Agent,Merchant,5000,Success,2025-06-28,23,No
+204,CUST00061,Guinea,Withdrawal,USSD,Individual,6600,Success,2025-03-26,31,No
+205,CUST00031,Cote d'Ivoire,Transfer,USSD,Individual,33800,Success,2025-09-21,61,No
+206,CUST00070,Burkina Faso,Airtime Topup,Mobile App,SME,4400,Success,2025-12-31,33,No
+207,CUST00202,Cote d'Ivoire,Transfer,Agent,Individual,11200,Success,2025-02-17,65,No
+208,CUST00189,Cote d'Ivoire,Transfer,USSD,Merchant,238100,Success,2025-07-23,45,No
+209,CUST00254,Senegal,Airtime Topup,Agent,Individual,2000,Success,2025-01-25,,No
+210,CUST00236,Senegal,Merchant Payment,Agent,Individual,43500,Pending,2025-03-09,37,No
+211,CUST00141,Senegal,Withdrawal,Agent,Individual,16600,Success,2025-12-25,45,No
+212,CUST00049,Senegal,Transfer,Agent,Individual,58000,Pending,2025-08-05,48,Yes
+213,CUST00197,Senegal,Airtime Topup,Agent,Individual,4200,Success,2025-11-25,27,Yes
+214,CUST00289,Senegal,Transfer,Agent,Individual,16400,Success,2025-12-18,31,Yes
+215,CUST00052,Senegal,Deposit,USSD,Individual,8400,Success,2025-11-27,53,No
+216,CUST00312,Senegal,Merchant Payment,Agent,Merchant,86500,Success,2025-04-07,36,No
+217,CUST00123,Cote d'Ivoire,Deposit,Agent,Individual,76200,Pending,2025-06-12,54,No
+218,CUST00280,Mali,Bill Payment,Mobile App,Merchant,32600,Success,2025-12-26,58,No
+219,CUST00316,Senegal,Deposit,Agent,Merchant,29600,Success,2025-11-29,22,No
+220,CUST00224,Mali,Airtime Topup,Agent,Individual,3200,Success,2025-12-03,25,Yes
+221,CUST00071,Mali,Deposit,Mobile App,Individual,53700,Success,2025-03-06,35,No
+222,CUST00061,Guinea,Deposit,USSD,Individual,15000,Success,2025-07-04,,No
+223,CUST00086,Cote d'Ivoire,Withdrawal,Agent,Individual,19900,Success,2025-01-23,18,No
+224,CUST00242,Cote d'Ivoire,Merchant Payment,Agent,SME,187200,Success,2025-05-08,64,No
+225,CUST00040,Cote d'Ivoire,Deposit,USSD,Individual,6100,Success,2025-07-25,47,No
+226,CUST00160,Cote d'Ivoire,Transfer,Agent,Individual,15200,Success,2025-08-26,49,No
+227,CUST00101,Mali,Transfer,USSD,Individual,15600,Success,2025-01-05,18,No
+228,CUST00193,Guinea,Bill Payment,Agent,Individual,8300,Pending,2025-12-31,20,No
+229,CUST00267,Cote d'Ivoire,Airtime Topup,Agent,Individual,3400,Success,2025-10-31,45,No
+230,CUST00067,Senegal,Withdrawal,Agent,Merchant,121900,Success,2025-05-20,30,Yes
+231,CUST00300,Senegal,Deposit,Agent,Individual,5900,Success,2025-08-20,34,No
+232,CUST00047,Senegal,Bill Payment,USSD,Individual,18700,Success,2025-09-20,,No
+233,CUST00090,Senegal,Withdrawal,Agent,Individual,7100,Success,2025-03-13,21,No
+234,CUST00114,Senegal,Airtime Topup,Agent,Individual,1700,Success,2025-01-12,30,No
+235,CUST00228,Guinea,Deposit,USSD,Merchant,36600,Success,2025-07-15,29,No
+236,CUST00096,Senegal,Transfer,Agent,Individual,21100,Success,2025-10-09,23,No
+237,CUST00071,Cote d'Ivoire,Transfer,USSD,Individual,4600,Success,2025-09-03,49,No
+238,CUST00290,Cote d'Ivoire,Withdrawal,Agent,Individual,17900,Success,2025-01-29,32,No
+239,CUST00199,Cote d'Ivoire,Airtime Topup,USSD,Individual,3600,Failed,2025-01-15,40,No
+240,CUST00289,Senegal,Merchant Payment,USSD,Merchant,168300,Success,2025-01-20,32,No
+241,CUST00011,Cote d'Ivoire,Deposit,Mobile App,Individual,2200,Failed,2025-06-15,,Yes
+242,CUST00073,Guinea,Airtime Topup,Mobile App,SME,1900,Success,2025-03-22,45,No
+243,CUST00250,Mali,Deposit,Mobile App,Individual,5300,Success,2025-06-07,36,Yes
+244,CUST00001,Burkina Faso,Merchant Payment,Agent,SME,375000,Failed,2025-04-24,24,No
+245,CUST00073,Cote d'Ivoire,Deposit,Agent,Individual,50900,Success,2025-06-21,34,No
+246,CUST00035,Cote d'Ivoire,Airtime Topup,USSD,Individual,1200,Success,2025-07-13,42,Yes
+247,CUST00246,Guinea,Transfer,USSD,Individual,9600,Success,2025-01-11,24,Yes
+248,CUST00088,Guinea,Deposit,Agent,SME,207600,Pending,2025-09-05,45,No
+249,CUST00085,Mali,Transfer,Agent,Individual,40200,Success,2025-10-04,36,No
+250,CUST00050,Senegal,Transfer,USSD,Individual,9600,Success,2025-12-05,48,No
+251,CUST00014,Senegal,Transfer,Mobile App,Individual,9100,Success,2025-11-25,29,No
+252,CUST00196,Cote d'Ivoire,Transfer,Agent,Individual,8000,Success,2025-12-23,23,No
+253,CUST00278,Cote d'Ivoire,Bill Payment,Agent,Individual,58100,Success,2025-09-01,33,No
+254,CUST00041,Cote d'Ivoire,Airtime Topup,Agent,Individual,4900,Success,2025-08-18,28,No
+255,CUST00099,Senegal,Transfer,Mobile App,Individual,24800,Failed,2025-02-04,53,No
+256,CUST00167,Guinea,Transfer,Mobile App,Individual,26000,Success,2025-02-27,27,No
+257,CUST00299,Mali,Merchant Payment,Mobile App,Individual,6200,Success,2025-06-26,34,No
+258,CUST00249,Cote d'Ivoire,Transfer,Agent,Individual,22200,Success,2025-07-22,39,No
+259,CUST00026,Mali,Merchant Payment,Mobile App,Individual,25000,Success,2025-09-09,61,Yes
+260,CUST00117,Senegal,Merchant Payment,Agent,Merchant,30500,Success,2025-04-07,44,No
+261,CUST00265,Guinea,Airtime Topup,Agent,Individual,1100,Success,2025-10-19,,No
+262,CUST00103,Guinea,Withdrawal,Agent,Merchant,68800,Success,2025-09-16,25,No
+263,CUST00124,Cote d'Ivoire,Transfer,Agent,Merchant,57600,Success,2025-05-13,62,Yes
+264,CUST00015,Cote d'Ivoire,Deposit,USSD,SME,280000,Success,2025-05-18,50,Yes
+265,CUST00005,Cote d'Ivoire,Deposit,Agent,Merchant,21000,Failed,2025-12-31,59,No
+266,CUST00193,Guinea,Transfer,Agent,Individual,14400,Success,2025-01-04,60,No
+267,CUST00192,Cote d'Ivoire,Transfer,Agent,Individual,12900,Success,2025-06-16,34,No
+268,CUST00334,Senegal,Deposit,USSD,Merchant,69800,Success,2025-01-14,36,No
+269,CUST00215,Cote d'Ivoire,Bill Payment,USSD,SME,44200,Success,2025-11-23,60,No
+270,CUST00154,Guinea,Airtime Topup,Mobile App,Individual,3900,Success,2025-12-15,59,Yes
+271,CUST00182,Senegal,Airtime Topup,Agent,Merchant,2600,Success,2025-01-28,55,No
+272,CUST00318,Senegal,Airtime Topup,Agent,Merchant,700,Success,2025-03-12,39,No
+273,CUST00292,Guinea,Merchant Payment,Agent,Merchant,38600,Success,2025-04-18,28,No
+274,CUST00082,Cote d'Ivoire,Bill Payment,Agent,Individual,58100,Success,2025-01-20,64,No
+275,CUST00008,Guinea,Bill Payment,Agent,Individual,32700,Success,2025-02-03,37,No
+276,CUST00234,Mali,Transfer,Agent,Merchant,121200,Success,2025-07-03,28,No
+277,CUST00207,Senegal,Withdrawal,Mobile App,Individual,3600,Success,2025-12-31,20,No
+278,CUST00328,Senegal,Transfer,Agent,SME,159700,Success,2025-12-20,46,No
+279,CUST00281,Senegal,Bill Payment,Agent,Individual,10600,Success,2025-11-15,26,No
+280,CUST00054,Cote d'Ivoire,Transfer,Agent,Merchant,48700,Success,2025-09-25,40,No
+281,CUST00152,Senegal,Transfer,Mobile App,Individual,12900,Success,2025-02-15,54,No
+282,CUST00077,Burkina Faso,Airtime Topup,Agent,Individual,2600,Pending,2025-05-16,24,No
+283,CUST00021,Guinea,Withdrawal,USSD,Individual,3300,Success,2025-08-13,35,No
+284,CUST00048,Cote d'Ivoire,Withdrawal,Agent,Individual,9300,Success,2025-09-02,59,No
+285,CUST00086,Senegal,Bill Payment,Agent,SME,37500,Success,2025-12-14,57,No
+286,CUST00184,Mali,Airtime Topup,Mobile App,Individual,2700,Success,2025-08-14,,No
+287,CUST00161,Senegal,Airtime Topup,Agent,Individual,4800,Success,2025-09-23,62,No
+288,CUST00222,Mali,Withdrawal,Agent,Individual,5000,Success,2025-11-10,,No
+289,CUST00081,Cote d'Ivoire,Transfer,Agent,Individual,22200,Success,2025-05-23,,No
+290,CUST00330,Cote d'Ivoire,Airtime Topup,Agent,Individual,2700,Success,2025-09-12,19,Yes
+291,CUST00212,Senegal,Transfer,USSD,Merchant,143000,Success,2025-08-22,41,No
+292,CUST00115,Guinea,Withdrawal,USSD,Individual,21300,Success,2025-02-19,32,Yes
+293,CUST00182,Guinea,Merchant Payment,Agent,Individual,17900,Success,2025-03-13,65,No
+294,CUST00055,Senegal,Deposit,Agent,Merchant,28000,Success,2025-01-24,61,No
+295,CUST00231,Cote d'Ivoire,Transfer,Agent,SME,108700,Success,2025-09-18,29,No
+296,CUST00089,Mali,Deposit,Agent,Individual,38500,Success,2025-11-08,33,No
+297,CUST00176,Burkina Faso,Transfer,Agent,Individual,39800,Success,2025-12-26,38,No
+298,CUST00284,Mali,Withdrawal,USSD,Individual,7000,Pending,2025-11-29,29,No
+299,CUST00327,Cote d'Ivoire,Deposit,Agent,Individual,17900,Success,2025-10-01,45,No
+300,CUST00268,Senegal,Withdrawal,Agent,Individual,3000,Pending,2025-12-16,21,No
+301,CUST00152,Senegal,Transfer,Agent,Individual,21800,Success,2025-04-25,53,No
+302,CUST00262,Guinea,Airtime Topup,Agent,Individual,4800,Pending,2025-06-10,21,Yes
+303,CUST00129,Senegal,Airtime Topup,Mobile App,Individual,3700,Success,2025-10-29,56,No
+304,CUST00100,Senegal,Deposit,USSD,Individual,5300,Success,2025-08-08,34,Yes
+305,CUST00300,Guinea,Deposit,Agent,SME,153400,Success,2025-12-05,54,No
+306,CUST00038,Guinea,Withdrawal,Agent,Individual,4000,Success,2025-10-02,40,No
+307,CUST00110,Mali,Withdrawal,Agent,SME,124500,Success,2025-11-29,,No
+308,CUST00229,Senegal,Transfer,Mobile App,Individual,6000,Success,2025-05-12,36,Yes
+309,CUST00265,Guinea,Withdrawal,USSD,Individual,5600,Failed,2025-03-27,52,No
+310,CUST00321,Senegal,Bill Payment,USSD,Merchant,34600,Success,2025-08-11,22,No
+311,CUST00079,Senegal,Bill Payment,Agent,Individual,8900,Success,2025-05-13,46,No
+312,CUST00222,Cote d'Ivoire,Withdrawal,Agent,Individual,18400,Success,2025-01-24,22,No
+313,CUST00258,Senegal,Airtime Topup,Agent,Individual,2300,Success,2025-08-31,32,Yes
+314,CUST00201,Guinea,Airtime Topup,Agent,Individual,3000,Success,2025-04-18,64,No
+315,CUST00212,Burkina Faso,Airtime Topup,Agent,Individual,1000,Success,2025-10-18,53,No
+316,CUST00282,Senegal,Bill Payment,Agent,Individual,24600,Success,2025-05-01,57,Yes
+317,CUST00100,Cote d'Ivoire,Transfer,USSD,Individual,17400,Success,2025-06-11,28,Yes
+318,CUST00127,Guinea,Bill Payment,USSD,Individual,23200,Success,2025-08-17,37,No
+319,CUST00056,Senegal,Transfer,USSD,Merchant,19200,Success,2025-11-17,22,No
+320,CUST00260,Mali,Airtime Topup,USSD,Merchant,1200,Success,2025-10-29,36,Yes
+321,CUST00257,Cote d'Ivoire,Withdrawal,Agent,Individual,16100,Success,2025-08-17,54,No
+322,CUST00338,Guinea,Deposit,USSD,SME,67800,Success,2025-12-09,41,No
+323,CUST00233,Guinea,Deposit,USSD,Individual,4000,Success,2025-10-19,59,No
+324,CUST00301,Mali,Airtime Topup,Agent,Individual,2100,Success,2025-09-07,56,Yes
+325,CUST00072,Cote d'Ivoire,Withdrawal,Agent,Individual,7600,Success,2025-03-02,44,No
+326,CUST00059,Cote d'Ivoire,Transfer,Agent,Individual,3100,Success,2025-11-19,54,Yes
+327,CUST00086,Senegal,Deposit,Mobile App,Individual,14600,Success,2025-12-05,23,No
+328,CUST00311,Burkina Faso,Airtime Topup,Agent,Merchant,4200,Success,2025-12-04,28,No
+329,CUST00176,Burkina Faso,Transfer,Agent,Individual,18800,Success,2025-03-18,29,No
+330,CUST00315,Mali,Airtime Topup,Agent,Merchant,4600,Success,2025-01-01,61,No
+331,CUST00268,Cote d'Ivoire,Airtime Topup,USSD,Individual,4000,Success,2025-12-23,45,Yes
+332,CUST00245,Guinea,Merchant Payment,Agent,Individual,14500,Success,2025-01-04,25,No
+333,CUST00193,Mali,Bill Payment,Agent,Individual,18900,Success,2025-08-05,57,No
+334,CUST00204,Mali,Withdrawal,USSD,Individual,9000,Success,2025-06-07,63,No
+335,CUST00071,Guinea,Transfer,USSD,Individual,18500,Success,2025-07-25,53,No
+336,CUST00027,Senegal,Merchant Payment,Agent,Individual,12200,Success,2025-02-10,64,No
+337,CUST00206,Mali,Transfer,USSD,Individual,18800,Success,2025-12-03,51,No
+338,CUST00018,Guinea,Transfer,USSD,Individual,19400,Success,2025-03-22,35,No
+339,CUST00181,Mali,Withdrawal,Agent,Individual,17100,Success,2025-10-26,35,No
+340,CUST00100,Cote d'Ivoire,Withdrawal,Agent,Individual,13600,Success,2025-06-24,50,No
+341,CUST00276,Guinea,Transfer,USSD,SME,131000,Success,2025-08-23,55,No
+342,CUST00247,Senegal,Deposit,USSD,SME,125100,Success,2025-06-30,18,No
+343,CUST00135,Senegal,Deposit,USSD,Merchant,46900,Failed,2025-05-18,65,No
+344,CUST00098,Cote d'Ivoire,Deposit,USSD,Merchant,31500,Success,2025-11-13,24,Yes
+345,CUST00041,Mali,Transfer,USSD,Merchant,51600,Success,2025-11-14,54,No
+346,CUST00252,Senegal,Bill Payment,Agent,Individual,33900,Success,2025-10-04,,No
+347,CUST00090,Cote d'Ivoire,Deposit,Agent,Individual,11100,Success,2025-05-13,34,No
+348,CUST00242,Burkina Faso,Withdrawal,Agent,Individual,8500,Success,2025-07-25,29,No
+349,CUST00295,Mali,Airtime Topup,USSD,Merchant,1400,Success,2025-03-18,18,No
+350,CUST00256,Senegal,Airtime Topup,USSD,Individual,1600,Failed,2025-01-25,62,No
+351,CUST00111,Guinea,Transfer,USSD,Individual,9400,Success,2025-05-12,44,Yes
+352,CUST00311,Senegal,Transfer,USSD,Individual,24300,Success,2025-09-07,46,No
+353,CUST00196,Mali,Transfer,Mobile App,Merchant,38500,Success,2025-02-06,39,No
+354,CUST00163,Mali,Bill Payment,USSD,Individual,14200,Failed,2025-03-06,60,No
+355,CUST00041,Senegal,Withdrawal,Agent,SME,95900,Success,2025-09-26,23,Yes
+356,CUST00317,Senegal,Transfer,Mobile App,Individual,8200,Success,2025-03-09,28,Yes
+357,CUST00340,Cote d'Ivoire,Merchant Payment,Mobile App,Individual,14400,Failed,2025-10-04,56,No
+358,CUST00326,Guinea,Transfer,USSD,Individual,39400,Success,2025-02-15,41,No
+359,CUST00080,Cote d'Ivoire,Deposit,USSD,Merchant,34400,Success,2025-09-09,48,No
+360,CUST00221,Guinea,Transfer,USSD,Individual,11900,Success,2025-11-27,42,No
+361,CUST00041,Cote d'Ivoire,Withdrawal,USSD,Merchant,158100,Success,2025-09-30,44,No
+362,CUST00036,Senegal,Withdrawal,USSD,Individual,5800,Success,2025-01-10,52,Yes
+363,CUST00053,Senegal,Deposit,Agent,Individual,6800,Success,2025-09-13,47,No
+364,CUST00017,Cote d'Ivoire,Airtime Topup,Mobile App,Individual,2600,Success,2025-05-09,18,Yes
+365,CUST00128,Cote d'Ivoire,Merchant Payment,Agent,SME,30600,Success,2025-12-07,48,No
+366,CUST00160,Burkina Faso,Deposit,USSD,Individual,14400,Success,2025-06-02,21,No
+367,CUST00112,Burkina Faso,Withdrawal,Agent,Individual,35300,Success,2025-05-05,,Yes
+368,CUST00244,Mali,Deposit,USSD,Individual,13400,Success,2025-11-17,40,No
+369,CUST00275,Guinea,Deposit,Agent,SME,334600,Success,2025-08-13,19,No
+370,CUST00184,Mali,Withdrawal,Agent,Individual,15900,Success,2025-10-18,40,No
+371,CUST00240,Senegal,Airtime Topup,Mobile App,Individual,2200,Success,2025-11-23,64,No
+372,CUST00010,Mali,Withdrawal,USSD,Individual,22900,Success,2025-10-10,36,No
+373,CUST00329,Cote d'Ivoire,Deposit,USSD,Individual,18400,Success,2025-11-16,34,Yes
+374,CUST00114,Mali,Deposit,Mobile App,Individual,12000,Success,2025-11-24,53,No
+375,CUST00213,Guinea,Airtime Topup,Agent,Individual,4300,Success,2025-04-21,24,Yes
+376,CUST00119,Cote d'Ivoire,Deposit,Agent,Individual,16500,Success,2025-08-01,58,No
+377,CUST00235,Mali,Transfer,Agent,Merchant,55300,Success,2025-10-01,46,No
+378,CUST00162,Cote d'Ivoire,Merchant Payment,USSD,Individual,38200,Success,2025-05-04,31,No
+379,CUST00282,Burkina Faso,Withdrawal,Mobile App,Individual,8000,Pending,2025-11-02,,Yes
+380,CUST00155,Senegal,Merchant Payment,Agent,Individual,13800,Success,2025-02-18,,No
+381,CUST00071,Senegal,Airtime Topup,Agent,Individual,3100,Success,2025-02-09,48,No
+382,CUST00296,Guinea,Deposit,USSD,Individual,26500,Success,2025-06-21,45,No
+383,CUST00062,Guinea,Withdrawal,USSD,Individual,10600,Success,2025-10-04,38,No
+384,CUST00114,Senegal,Bill Payment,Mobile App,SME,10000,Success,2025-07-21,39,Yes
+385,CUST00293,Mali,Transfer,Agent,Individual,9900,Success,2025-09-04,49,No
+386,CUST00293,Senegal,Transfer,USSD,Individual,11400,Success,2025-11-01,37,No
+387,CUST00180,Mali,Merchant Payment,Agent,Individual,6900,Success,2025-02-13,21,No
+388,CUST00318,Burkina Faso,Airtime Topup,USSD,Individual,2500,Success,2025-04-18,31,No
+389,CUST00268,Mali,Transfer,USSD,SME,180800,Success,2025-12-06,34,No
+390,CUST00146,Senegal,Bill Payment,Agent,Individual,55200,Success,2025-02-25,,No
+391,CUST00333,Cote d'Ivoire,Merchant Payment,Agent,Individual,39200,Success,2025-02-15,50,No
+392,CUST00288,Burkina Faso,Deposit,Agent,Individual,9200,Success,2025-06-27,40,No
+393,CUST00121,Burkina Faso,Merchant Payment,Agent,Individual,7800,Pending,2025-01-16,35,No
+394,CUST00175,Guinea,Transfer,Agent,Individual,16700,Success,2025-03-20,37,No
+395,CUST00169,Cote d'Ivoire,Deposit,USSD,Individual,18300,Success,2025-12-19,51,No
+396,CUST00221,Burkina Faso,Merchant Payment,Agent,SME,185200,Success,2025-03-02,27,No
+397,CUST00164,Guinea,Withdrawal,Agent,Individual,30300,Success,2025-02-24,19,No
+398,CUST00314,Mali,Transfer,USSD,Individual,11800,Success,2025-07-18,26,No
+399,CUST00116,Senegal,Bill Payment,Agent,Individual,59400,Success,2025-02-03,46,No
+400,CUST00251,Mali,Airtime Topup,Mobile App,Individual,4200,Success,2025-07-21,65,No
+401,CUST00275,Cote d'Ivoire,Airtime Topup,USSD,Individual,700,Pending,2025-09-23,65,Yes
+402,CUST00199,Cote d'Ivoire,Transfer,Agent,Individual,10900,Success,2025-08-25,36,No
+403,CUST00028,Mali,Merchant Payment,Agent,Individual,4300,Success,2025-10-27,62,No
+404,CUST00202,Cote d'Ivoire,Transfer,Agent,Individual,19300,Success,2025-05-09,59,No
+405,CUST00084,Mali,Deposit,Agent,Individual,9000,Success,2025-09-19,28,No
+406,CUST00195,Senegal,Deposit,Agent,Merchant,82400,Success,2025-12-31,,No
+407,CUST00229,Senegal,Deposit,Mobile App,SME,98000,Success,2025-09-10,55,No
+408,CUST00233,Cote d'Ivoire,Deposit,USSD,Individual,15800,Success,2025-04-17,,Yes
+409,CUST00335,Cote d'Ivoire,Deposit,Agent,Individual,16500,Success,2025-02-25,29,No
+410,CUST00146,Mali,Bill Payment,USSD,Merchant,36800,Failed,2025-02-17,38,No
+411,CUST00195,Guinea,Bill Payment,USSD,Individual,52300,Success,2025-07-31,62,No
+412,CUST00030,Senegal,Bill Payment,USSD,SME,56400,Pending,2025-05-28,38,No
+413,CUST00295,Burkina Faso,Withdrawal,Agent,Individual,14400,Success,2025-04-03,32,No
+414,CUST00100,Senegal,Deposit,USSD,Individual,43000,Success,2025-10-14,31,Yes
+415,CUST00104,Mali,Withdrawal,Agent,Individual,17900,Success,2025-06-20,64,No
+416,CUST00015,Guinea,Deposit,USSD,Merchant,46700,Success,2025-03-11,58,No
+417,CUST00275,Guinea,Transfer,USSD,Merchant,16100,Success,2025-12-14,52,Yes
+418,CUST00296,Mali,Airtime Topup,Mobile App,Individual,600,Pending,2025-11-17,28,No
+419,CUST00200,Senegal,Deposit,USSD,Individual,72600,Success,2025-02-14,33,No
+420,CUST00155,Senegal,Withdrawal,Agent,Merchant,45700,Success,2025-09-14,39,No
+421,CUST00269,Cote d'Ivoire,Withdrawal,USSD,Individual,4700,Failed,2025-03-01,,No
+422,CUST00305,Guinea,Withdrawal,Mobile App,Individual,56100,Success,2025-06-09,31,No
+423,CUST00099,Senegal,Transfer,USSD,Individual,9200,Success,2025-11-15,24,No
+424,CUST00180,Cote d'Ivoire,Withdrawal,Mobile App,Merchant,54600,Success,2025-06-23,21,Yes
+425,CUST00242,Burkina Faso,Deposit,Agent,Individual,8100,Success,2025-11-19,62,No
+426,CUST00183,Cote d'Ivoire,Airtime Topup,USSD,Individual,3900,Success,2025-03-09,62,No
+427,CUST00234,Cote d'Ivoire,Transfer,USSD,Individual,27800,Success,2025-04-04,60,No
+428,CUST00167,Cote d'Ivoire,Deposit,Agent,Individual,12500,Success,2025-11-06,50,Yes
+429,CUST00055,Cote d'Ivoire,Transfer,USSD,Individual,10600,Success,2025-10-08,48,No
+430,CUST00175,Senegal,Bill Payment,Agent,SME,43200,Success,2025-12-09,63,No
+431,CUST00250,Senegal,Transfer,Agent,Individual,12000,Success,2025-11-03,56,No
+432,CUST00195,Cote d'Ivoire,Transfer,Agent,Individual,4100,Success,2025-01-01,60,Yes
+433,CUST00273,Senegal,Transfer,Agent,Individual,28000,Success,2025-12-14,45,No
+434,CUST00177,Burkina Faso,Transfer,USSD,Individual,6300,Success,2025-08-10,43,No
+435,CUST00196,Cote d'Ivoire,Transfer,Agent,Individual,4400,Success,2025-07-04,27,No
+436,CUST00065,Senegal,Deposit,Agent,Individual,12900,Pending,2025-02-13,44,No
+437,CUST00310,Burkina Faso,Transfer,Agent,Individual,27300,Success,2025-08-06,54,No
+438,CUST00122,Mali,Withdrawal,Mobile App,Individual,12900,Success,2025-12-20,64,No
+439,CUST00144,Cote d'Ivoire,Deposit,Mobile App,Individual,11500,Failed,2025-02-09,52,No
+440,CUST00160,Mali,Merchant Payment,Agent,Individual,6800,Success,2025-06-19,36,No
+441,CUST00019,Mali,Transfer,Agent,Merchant,22600,Success,2025-10-21,,No
+442,CUST00320,Senegal,Transfer,Agent,Individual,22500,Success,2025-05-21,18,No
+443,CUST00310,Senegal,Transfer,Agent,Individual,23700,Success,2025-09-06,51,No
+444,CUST00176,Burkina Faso,Merchant Payment,USSD,Merchant,252700,Success,2025-07-16,46,No
+445,CUST00086,Senegal,Bill Payment,Agent,Individual,14200,Success,2025-06-04,52,No
+446,CUST00200,Cote d'Ivoire,Deposit,Mobile App,Individual,38700,Success,2025-09-29,20,Yes
+447,CUST00273,Mali,Merchant Payment,Agent,Merchant,93600,Success,2025-02-20,55,No
+448,CUST00124,Mali,Transfer,Agent,Individual,18400,Success,2025-12-11,,Yes
+449,CUST00211,Senegal,Deposit,Agent,Individual,9200,Success,2025-02-17,,No
+450,CUST00112,Burkina Faso,Transfer,USSD,Individual,23400,Success,2025-11-28,29,No
+451,CUST00095,Senegal,Transfer,Mobile App,Individual,29800,Success,2025-12-08,38,No
+452,CUST00038,Senegal,Deposit,Agent,SME,26100,Success,2025-02-05,30,No
+453,CUST00092,Mali,Deposit,Agent,Individual,15900,Success,2025-05-13,22,Yes
+454,CUST00129,Guinea,Deposit,Agent,Individual,11200,Success,2025-07-20,50,No
+455,CUST00252,Cote d'Ivoire,Withdrawal,USSD,Merchant,25200,Success,2025-12-19,48,Yes
+456,CUST00275,Burkina Faso,Withdrawal,USSD,Individual,4000,Pending,2025-02-11,36,No
+457,CUST00091,Cote d'Ivoire,Merchant Payment,USSD,Individual,11300,Success,2025-09-07,58,No
+458,CUST00098,Senegal,Deposit,USSD,Individual,13200,Success,2025-06-07,46,No
+459,CUST00009,Senegal,Deposit,USSD,Individual,20400,Success,2025-10-02,55,No
+460,CUST00037,Senegal,Deposit,USSD,Individual,18400,Success,2025-01-26,24,No
+461,CUST00088,Guinea,Deposit,USSD,Individual,18800,Success,2025-04-14,65,No
+462,CUST00167,Senegal,Bill Payment,Agent,Individual,46700,Success,2025-07-09,46,No
+463,CUST00298,Senegal,Deposit,USSD,Individual,13100,Success,2025-02-15,55,No
+464,CUST00214,Mali,Airtime Topup,Agent,Individual,2500,Success,2025-03-31,20,No
+465,CUST00256,Mali,Deposit,USSD,Individual,10400,Success,2025-09-29,57,No
+466,CUST00277,Cote d'Ivoire,Transfer,USSD,Individual,41100,Success,2025-01-23,,No
+467,CUST00108,Cote d'Ivoire,Withdrawal,USSD,Merchant,95400,Success,2025-05-01,55,No
+468,CUST00215,Senegal,Bill Payment,Agent,Merchant,45600,Success,2025-07-12,22,No
+469,CUST00249,Senegal,Transfer,Agent,Individual,6600,Success,2025-04-10,35,No
+470,CUST00066,Senegal,Transfer,Agent,Individual,12300,Success,2025-04-23,56,No
+471,CUST00327,Burkina Faso,Merchant Payment,USSD,Individual,7100,Success,2025-04-21,47,No
+472,CUST00220,Mali,Withdrawal,Agent,Individual,49900,Success,2025-10-21,44,No
+473,CUST00021,Burkina Faso,Bill Payment,Agent,Individual,43300,Success,2025-09-11,53,No
+474,CUST00209,Burkina Faso,Deposit,Agent,Individual,4500,Success,2025-12-27,54,No
+475,CUST00013,Burkina Faso,Transfer,Agent,Individual,24000,Success,2025-11-18,62,No
+476,CUST00017,Senegal,Bill Payment,USSD,Individual,42700,Success,2025-06-21,21,No
+477,CUST00187,Guinea,Deposit,Agent,Individual,10700,Success,2025-02-04,31,Yes
+478,CUST00172,Senegal,Deposit,Agent,SME,741600,Success,2025-04-26,35,No
+479,CUST00217,Senegal,Deposit,Agent,Individual,13900,Success,2025-12-14,36,No
+480,CUST00189,Guinea,Merchant Payment,USSD,SME,94200,Failed,2025-05-28,22,Yes
+481,CUST00142,Senegal,Deposit,Agent,Individual,9300,Failed,2025-08-31,46,No
+482,CUST00011,Senegal,Deposit,Mobile App,Individual,11100,Success,2025-06-17,60,No
+483,CUST00281,Cote d'Ivoire,Withdrawal,Agent,Merchant,28800,Success,2025-05-28,21,Yes
+484,CUST00146,Cote d'Ivoire,Deposit,Mobile App,Individual,60900,Success,2025-03-20,25,Yes
+485,CUST00163,Cote d'Ivoire,Transfer,Agent,Individual,31300,Pending,2025-03-17,52,No
+486,CUST00274,Cote d'Ivoire,Merchant Payment,Agent,Individual,5400,Success,2025-01-03,52,No
+487,CUST00170,Mali,Withdrawal,Mobile App,SME,232600,Success,2025-08-15,25,No
+488,CUST00021,Senegal,Transfer,Agent,Individual,31100,Success,2025-01-29,30,No
+489,CUST00114,Guinea,Bill Payment,Agent,Individual,57700,Pending,2025-07-21,38,No
+490,CUST00262,Burkina Faso,Merchant Payment,Agent,Individual,28900,Success,2025-05-26,37,No
+491,CUST00288,Senegal,Bill Payment,Agent,SME,49300,Pending,2025-08-06,44,Yes
+492,CUST00301,Mali,Deposit,Agent,SME,102700,Failed,2025-10-30,23,Yes
+493,CUST00328,Burkina Faso,Withdrawal,USSD,Individual,20000,Success,2025-07-15,49,Yes
+494,CUST00155,Guinea,Withdrawal,USSD,Individual,31900,Success,2025-05-28,49,No
+495,CUST00331,Senegal,Deposit,Agent,SME,119600,Success,2025-11-18,62,No
+496,CUST00192,Cote d'Ivoire,Transfer,USSD,Individual,5500,Failed,2025-03-11,21,No
+497,CUST00215,Mali,Merchant Payment,Agent,Individual,16400,Success,2025-11-18,24,No
+498,CUST00086,Cote d'Ivoire,Airtime Topup,USSD,Individual,3600,Success,2025-10-24,27,Yes
+499,CUST00266,Senegal,Airtime Topup,Agent,Merchant,2800,Success,2025-10-14,51,No
+500,CUST00283,Mali,Airtime Topup,Agent,Merchant,3600,Success,2025-08-15,56,No

@@ -1,0 +1,128 @@
+\# Orange Money West Africa — Transaction Analysis
+
+
+
+\## What is this project?
+
+
+
+An analysis of 500 mobile money transactions across five West African
+
+countries where Orange Money operates. The goal is to answer a real
+
+business question Orange's leadership would actually care about, using
+
+SQL, and turn the results into recommendations — not just run queries
+
+for practice.
+
+
+
+\## The business question
+
+
+
+Orange Money is deciding two things for 2026:
+
+1\. Which countries deserve more investment in their agent network
+
+&#x20;  (the physical/human network that lets customers deposit and
+
+&#x20;  withdraw cash)
+
+2\. Which transaction types and channels (Agent, USSD, Mobile App)
+
+&#x20;  to prioritize in product strategy
+
+
+
+This analysis uses transaction data to inform both decisions.
+
+
+
+\## The data
+
+
+
+`data/orange\_money\_transactions.csv` — 500 transactions across:
+
+\- 5 countries: Senegal, Côte d'Ivoire, Mali, Guinea, Burkina Faso
+
+\- 6 transaction types: Deposit, Withdrawal, Transfer, Bill Payment,
+
+&#x20; Airtime Topup, Merchant Payment
+
+\- 3 channels: Agent, USSD, Mobile App
+
+\- 3 customer segments: Individual, Merchant, SME
+
+
+
+\## The three questions this analysis answers
+
+
+
+\*\*1. Where is the money moving?\*\*
+
+Which countries and transaction types generate the most volume —
+
+this tells Orange where the biggest opportunity already is.
+
+
+
+\*\*2. Where is the system failing customers?\*\*
+
+Which countries/channels have the highest transaction failure
+
+rates — this points to where infrastructure or agent network
+
+investment is most urgently needed.
+
+
+
+\*\*3. Who are the highest-value customers?\*\*
+
+Do Individual, Merchant, and SME customers behave differently in
+
+transaction size and volume — this tells Orange who to design
+
+products around.
+
+
+
+\## Files
+
+
+
+\- `sql/01\_volume\_by\_market.sql` — queries answering question 1
+
+\- `sql/02\_failure\_analysis.sql` — queries answering question 2
+
+\- `sql/03\_customer\_segments.sql` — queries answering question 3
+
+\- `data/orange\_money\_transactions.csv` — the raw dataset
+
+
+
+\## Key findings
+
+
+
+\*(filled in as the analysis progresses)\*
+
+
+
+\## Limitations
+
+
+
+\- Synthetic dataset (built to practice realistic patterns, not
+
+&#x20; real Orange Money data)
+
+\- 500 rows — some subgroups (e.g. specific country + channel
+
+&#x20; combinations) are small enough that averages should be read
+
+&#x20; with caution
+
