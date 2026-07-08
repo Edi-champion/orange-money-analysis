@@ -107,8 +107,30 @@ products around.
 \## Key findings
 
 
+### Objective 1: Volume by transaction type
 
-\*(filled in as the analysis progresses)\*
+Deposit drives the most total volume (4.74M XOF), driven by a large
+average transaction size (43,473 XOF) rather than high frequency —
+Transfer actually has more transactions (126 vs 109) but a lower
+average size.
+
+Merchant Payment stands out on a per-transaction basis: despite having
+the fewest transactions (47), it has by far the highest average size
+(53,780 XOF) — a low-frequency, high-value segment worth understanding
+better (who are these merchants, and is there room to grow their
+transaction frequency, not just volume).
+
+Airtime Topup shows the lowest total volume (217,700 XOF), but this is
+purely a function of small transaction size (avg 2,864 XOF) — its
+transaction count (76) is actually higher than Bill Payment or
+Withdrawal. This reflects a high-frequency, low-value usage pattern
+typical of airtime top-ups, not low customer engagement, and shouldn't
+be read as an underperforming segment.
+
+**Recommendation:** Investigate the Merchant Payment segment
+specifically — understanding who these merchant customers are and
+whether transaction frequency (not just size) can be grown could be
+a high-value, underexplored opportunity.
 
 
 
